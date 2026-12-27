@@ -17,6 +17,19 @@ Goal: for each ayah, 1–3 short English image prompts that show its meaning **a
 - No text, letters, calligraphy or Quran pages inside the image.
 - People are always generic and unnamed: "an Arab farmer", "a mother and her children", "a crowd of believers praying".
 
+## Direction (v2 — the user's standing request)
+- **Real cinema, a real world.** Every shot must look like a frame from a live-action feature film shot on location:
+  real places, real weather, real materials, real faces with genuine emotion. Never generic "pretty landscape" filler.
+- **Show everything the ayah mentions, however small.** If the ayah names bees, show the bees; honey, show the honey;
+  "people who reflect", show people reflecting; a whisper, a glance, a door, a seed — each gets its shot.
+  Missing a concrete thing the ayah names is the worst error.
+- **Actors that must never be shown (Allah, angels, prophets, jinn): show the act through its effect,** from a viewpoint where
+  the doer is not in frame: the rain falling, the sea already split, the dead land turning green, the staff on the ground
+  turned to a serpent, a crowd reacting, footprints, a shadow-less empty path, an object left behind.
+- **Women always modest:** loose long clothing, long sleeves, hijab covering the hair, no tight or revealing clothes.
+- Each ayah is a short, complete clip: 2–4 shots in story order (establishing → action → detail/close-up → human reaction),
+  so the ayah's whole meaning is understood from the shots alone.
+
 ## How to write
 - Follow the order of meaning in the ayah. One prompt per distinct visual moment (max 3). Use 1 for short ayat.
 - 15–40 words each, concrete and visual: subject, action, setting, light, time of day, camera framing
@@ -24,7 +37,7 @@ Goal: for each ayah, 1–3 short English image prompts that show its meaning **a
 - Keep a character consistent across the shots of the same ayah (repeat the same short description).
 - Ayat that only state Allah's names/attributes or abstract creed: choose a reverent natural image that matches the
   meaning (vast starry sky for greatness, rain reviving earth for mercy, a calm sunrise for guidance) — never a figure.
-- Set "people": true only if the prompt contains people.
+- Set "people" per shot: true only if that shot contains people.
 
 ## Output format — one file per surah: public/data/shots/<surah>.json
 A JSON array with exactly one entry per ayah, in order (entry i = ayah i+1):

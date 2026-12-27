@@ -661,6 +661,15 @@ for (const s of LIBRARY) if (THUMB[s.id]) s.thumb = THUMB[s.id];
 
 // أوصاف لقطات سينمائية مكتوبة يدويًا لمشاهد المكتبة (P = في اللقطة أشخاص)
 const SHOTS = {
+"bees": [
+{"t":0,"prompt":"macro shot of a wild honeybee colony building golden wax honeycomb inside a rocky mountain crevice, bees crawling on the comb, morning light"},
+{"t":3.5,"prompt":"close-up of a beehive hanging from a tree branch and wooden beehive boxes on a farm trellis, bees flying in and out"},
+{"t":7,"prompt":"macro shot of honeybees landing on colorful fruit blossoms and flowers, collecting nectar and pollen, shallow depth of field"},
+{"t":12,"prompt":"a swarm of honeybees flying in a straight line along a valley path toward a distant hive, golden evening light, motion trails"},
+{"t":18,"prompt":"close-up of honey of different colors, amber, golden, dark brown, dripping from honeycomb into glass jars on a wooden table"},
+{"t":23,"prompt":"a modest elderly man in traditional Arab clothing tasting honey with a spoon beside a beehive, smiling gently, a woman in hijab and a child watching thoughtfully","people":true},
+{"t":25.5,"prompt":"three men in traditional robes sitting on a hillside at sunset looking closely at bees on flowers, contemplating in wonder","people":true}
+],
 "two-seas": [
 {
 "t": 0,
